@@ -1,0 +1,65 @@
+body{
+    background-color: #219ebc;
+    color: #fefae0;
+}
+
+.headings {
+  background-color: #135565;
+  color: #023047;            
+  text-align: center;
+  border-radius: 10px;
+}
+
+#titulo {
+  color: #ffcb69;
+}
+
+#subtitulo {
+  color: #fefae0;
+}
+
+#subtitulo_2 {
+  color: #cad2c5;
+  padding: 5px;
+}
+
+.card{
+    border: none;
+    border-radius: 15px;
+    height: 100%;
+}
+
+.card-body{
+    background-color: fefae0;
+    border-radius: 15px;
+    color: #023047;
+}
+
+.card-img-top{
+    height: 300px;
+    object-fit: cover;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+}
+
+.form-check{
+    margin-bottom: 10px;
+}
+
+.boton {
+  background-color: #219ebc;
+  border: none;
+}
+
+.boton:hover {
+  background-color: #177a8c;
+}
+
+a{
+    color: #ffb703;
+}
+
+a:hover {
+  color: #fb8500; 
+}
+
